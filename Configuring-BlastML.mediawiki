@@ -1,3 +1,5 @@
+This is the configuration data for your BlastML. There are many, so make sure you specify the needed params. The main goal is to make sure the the project is where everything sits after we create a new project (see 
+
 ```json
 cfg = CFG(
 		project={
