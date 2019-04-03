@@ -1,4 +1,6 @@
-This is the configuration data for your BlastML. There are many, so make sure you specify the needed params. The main goal is to make sure the the project is where everything sits after we create a new project (see 
+This is the configuration data for your BlastML. There are many, so make sure you specify the needed params. The main goal is to make sure the the project is where everything sits after we create a new project (see  [create new project](Creating a Project) part).
+
+Once you figure out the right settings, we create a new instance of BlastML to use through our entire project. (scroll all the way down)
 
 ```json
 cfg = CFG(
