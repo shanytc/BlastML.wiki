@@ -1,5 +1,5 @@
 Welcome to the BlastML wiki!
 
 ### Table of Contents
-1. [Installation](Configuring-BlastML)
+1. [Installation](Installation)
 2. [Configuration](Configuring-BlastML)
