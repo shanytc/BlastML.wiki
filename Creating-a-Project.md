@@ -7,3 +7,7 @@ The only thing needs to be done is creating your own project folder, and upload 
 Once you are ready, use this command (make sure you already have a BlastML() instance (the below code's instance name is: net)
 
 ```net.create_project()```
+
+once this is done, you can comment this line or remove this line since all of the folders are now ready to use with BlastML.
+
+If you want to create another project, the run this command again.
