@@ -1,1 +1,1 @@
-pip install BlastML
+```pip install BlastML```
