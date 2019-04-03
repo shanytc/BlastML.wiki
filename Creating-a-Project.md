@@ -4,7 +4,9 @@ In the configutation process, we already define where everything will be. Howeve
 
 The only thing needs to be done is creating your own project folder, and upload the entire /dataset/ folder (as described in the main github page of BlastML.
 
-Once you are ready, use this command (make sure you already have a BlastML() instance (the below code's instance name is: net)
+Once you are ready, use this command (make sure you already have a BlastML() instance ready; the below code's instance name is: net).
+
+**Run:**
 
 ```net.create_project()```
 
