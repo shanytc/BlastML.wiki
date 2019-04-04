@@ -4,6 +4,22 @@ _Note_: BlastML will continue to add pre-made CNN
 
 ### Select between various pre-made CNN:
 BlastML contains 3 CNN, a very simple (demo) CNN, ResNet18 and VGG16 implemented using the CNN builder.
+1. Simple
+2. VGG16
+3. ResNet18
+
+Once a BlastML() instance has been created, you can access these CNN using:
+```
+net.simple()
+net.vgg16()
+net.resnet18()
+```
+
+### Training your dataset
+Training is easy! we first compile our cnn and then call **.train()**, if we want to evaluate our network, chain it with **.evaluate()** method.
+
+_Note_: your project should already be ready at this point.<br/>
+_Note_: Evaluation gives overall estimation on your dataset.
 
 ```
 net.simple().compile().train().evaluate()
@@ -19,6 +35,8 @@ net.resnet18().compile().train().evaluate()
 
 ### CNN Builder
 This is a demo of a simple CNN using the CNN builder.
+Here you can chain many layers, pooling, dropput and many more methods together to create your own cnn!
+at the end we just chain the **.train()** and . **.evaluate()** methods to quickly train and test the custom cnn.
 
 ```
 net.create()\
