@@ -1,12 +1,12 @@
 You can easily select between various CNN implementations or create your own, with the CNN simple builder.
 
-_Note_: BlastML will continue add pre-made CNNs
+_Note_: BlastML will continue to add pre-made CNN
 
-### Select between various pre-made CNNs:
-BlastML contains 3 CNNs, a very simple (demo) CNN, ResNet18 and VGG16 implemented using the CNN builder.
+### Select between various pre-made CNN:
+BlastML contains 3 CNN, a very simple (demo) CNN, ResNet18 and VGG16 implemented using the CNN builder.
 
 ```
-net.simple().compile().train().evaluate().infer()
+net.simple().compile().train().evaluate()
 ```
 
 ```
